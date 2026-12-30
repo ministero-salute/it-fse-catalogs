@@ -1,0 +1,330 @@
+version,code,description,release_date
+1.0,00.91.0W,"Trapianto da donatore consanguineo compatibile, vivente",2026-12-30
+1.0,00.91.1W,"Trapianto da donatore consanguineo non compatibile, vivente",2026-12-30
+1.0,00.91.ZW,"Altro trapianto da donatore parente, vivente",2026-12-30
+1.0,00.92.0W,"Trapianto da donatore non consanguineo compatibile, vivente",2026-12-30
+1.0,00.92.1W,"Trapianto da donatore non consanguineo non compatibile, vivente",2026-12-30
+1.0,00.92.ZW,"Altro trapianto da donatore non-parente, vivente",2026-12-30
+1.0,00.93.0W,Trapianto da donatore in morte cerebrale,2026-12-30
+1.0,00.93.1W,Trapianto da donatore a cuore fermo,2026-12-30
+1.0,00.93.ZW,Altro trapianto da cadavere,2026-12-30
+1.0,02.04.10,Trapianto pericranico autologo,2026-12-30
+1.0,02.04.20,Trapianto pericranico eterologo,2026-12-30
+1.0,02.04.30,Innesto osseo autologo sul cranio,2026-12-30
+1.0,02.04.40,Innesto osseo omologo sul cranio,2026-12-30
+1.0,02.04.Z0,Altro innesto osseo sul cranio,2026-12-30
+1.0,04.61.1C,Trasposizione a cielo aperto di tratto extra-cranico di nervi cranici,2026-12-30
+1.0,04.61.Z0,Altra trasposizione di nervi cranici,2026-12-30
+1.0,04.62.1C,"Trasposizione di nervi del plesso brachiale, a cielo aperto",2026-12-30
+1.0,04.62.1M,"Trasposizione di nervi del plesso brachiale, mini-invasiva",2026-12-30
+1.0,04.62.2C,"Trasposizione di nervi della spalla, a cielo aperto",2026-12-30
+1.0,04.62.2M,"Trasposizione di nervi della spalla, mini-invasiva",2026-12-30
+1.0,04.62.3C,"Trasposizione di altri nervi dell'arto superiore, a cielo aperto",2026-12-30
+1.0,04.62.3M,"Trasposizione di altri nervi dell'arto superiore, mini-invasiva",2026-12-30
+1.0,04.62.6C,"Trasposizione anteriore del nervo ulnare al gomito, a cielo aperto",2026-12-30
+1.0,04.62.6M,"Trasposizione anteriore del nervo ulnare al gomito, mini-invasiva",2026-12-30
+1.0,04.62.7C,"Altra trasposizione del nervo ulnare al gomito, a cielo aperto",2026-12-30
+1.0,04.62.7M,"Altra trasposizione del nervo ulnare al gomito, mini-invasiva",2026-12-30
+1.0,04.62.9C,"Trasposizione di nervi della mano, a cielo aperto",2026-12-30
+1.0,04.62.AC,"Trasposizione di nervi del tronco, a cielo aperto",2026-12-30
+1.0,04.62.AM,"Trasposizione di nervi del tronco, mini-invasiva",2026-12-30
+1.0,04.62.BC,"Trasposizione di nervi dell'arto inferiore, a cielo aperto",2026-12-30
+1.0,04.62.Z0,Altra trasposizione di nervi periferici,2026-12-30
+1.0,06.94.00,Reimpianto di tessuto tiroideo SAI,2026-12-30
+1.0,06.95.00,Reimpianto di tessuto paratiroideo SAI,2026-12-30
+1.0,07.45.00,Reimpianto delle ghiandole surrenali SAI,2026-12-30
+1.0,07.94.00,Trapianto del timo SAI,2026-12-30
+1.0,11.60.00,Trapianto di cornea SAI,2026-12-30
+1.0,11.65.10,Trapianto autologo di tessuto congiuntivo-limbare,2026-12-30
+1.0,11.65.20,Trapianto omologo di tessuto congiuntivo-limbare,2026-12-30
+1.0,11.65.40,Trapianto autologo di cellule epiteliali limbari coltivate ex vivo,2026-12-30
+1.0,11.65.50,Trapianto omologo di cellule epiteliali limbari coltivate ex vivo,2026-12-30
+1.0,11.65.60,Trapianto autologo di epitelio limbare mediante tecnica SLET,2026-12-30
+1.0,11.65.70,Trapianto omologo di epitelio limbare mediante tecnica SLET,2026-12-30
+1.0,11.65.Z0,Altro trapianto di tessuto limbare o di cellule staminali limbari,2026-12-30
+1.0,11.6Z.00,Altro trapianto della cornea,2026-12-30
+1.0,33.51.00,Trapianto polmonare monolaterale,2026-12-30
+1.0,33.52.00,Trapianto polmonare bilaterale,2026-12-30
+1.0,33.53.00,Ritrapianto polmonare nella stessa degenza ospedaliera,2026-12-30
+1.0,33.5Z.00,"Altro trapianto di polmone, NAS",2026-12-30
+1.0,33.61.0C,Trapianto combinato cuore-polmone SAI,2026-12-30
+1.0,33.61.1C,Ritrapianto combinato cuore-polmone nella stessa degenza ospedaliera,2026-12-30
+1.0,35.21.1C,"Sostituzione di valvola aortica con protesi biologica, sternotomia parziale",2026-12-30
+1.0,35.21.2C,"Sostituzione di valvola aortica con protesi biologica, sternotomia completa",2026-12-30
+1.0,35.21.3C,"Sostituzione di valvola aortica con protesi biologica, mini-toracotomia",2026-12-30
+1.0,35.21.3M,"Sostituzione di valvola aortica con protesi biologica, video-assistita [mini-toracotomia]",2026-12-30
+1.0,35.21.4B,"Impianto di valvola aortica biologica transcatetere [TAVI], endovascolare trans-femorale percutanea",2026-12-30
+1.0,35.21.4D,"Impianto di valvola aortica biologica transcatetere [TAVI], endovascolare trans-femorale, accesso chirurgico",2026-12-30
+1.0,35.21.5B,"Impianto di valvola aortica biologica transcatetere [TAVI], endovascolare percutanea trans-ascellare/succlavia",2026-12-30
+1.0,35.21.5D,"Impianto di valvola aortica biologica transcatetere [TAVI], endovascolare trans-ascellare/succlavia, accesso chirurgico",2026-12-30
+1.0,35.21.6D,"Impianto di valvola aortica biologica transcatetere [TAVI], trans-apicale",2026-12-30
+1.0,35.21.7D,"Impianto di valvola aortica biologica transcatetere [TAVI], trans-aortica",2026-12-30
+1.0,35.21.8B,"Impianto di valvola aortica biologica transcatetere [TAVI], trans-carotidea percutanea",2026-12-30
+1.0,35.21.8D,"Impianto di valvola aortica biologica transcatetere [TAVI], trans-carotidea, accesso chirurgico",2026-12-30
+1.0,35.21.9B,"Impianto di valvola aortica biologica transcatetere [TAVI], accesso transcavale percutaneo",2026-12-30
+1.0,35.21.EC,Sostituzione di valvola aortica con pericardio autologo [sternotomia completa],2026-12-30
+1.0,35.21.FC,Sostituzione di valvola aortica mediante autotrapianto [autograft] di valvola polmonare,2026-12-30
+1.0,35.21.Z0,Altra sostituzione della valvola aortica con bioprotesi,2026-12-30
+1.0,35.22.1C,"Sostituzione di valvola aortica con protesi meccanica/sintetica, sternotomia parziale",2026-12-30
+1.0,35.22.2C,"Sostituzione di valvola aortica con protesi meccanica/sintetica, sternotomia completa",2026-12-30
+1.0,35.22.3C,"Sostituzione di valvola aortica con protesi meccanica/sintetica, mini-toracotomia",2026-12-30
+1.0,35.22.3M,"Sostituzione di valvola aortica con protesi meccanica/sintetica, video-assistita [mini-toracotomia]",2026-12-30
+1.0,35.22.Z0,Altra sostituzione di valvola aortica con protesi,2026-12-30
+1.0,35.23.1C,"Sostituzione di valvola mitrale con protesi biologica, sternotomia parziale",2026-12-30
+1.0,35.23.2C,"Sostituzione di valvola mitrale con protesi biologica, sternotomia completa",2026-12-30
+1.0,35.23.3C,"Sostituzione di valvola mitrale con protesi biologica, mini-toracotomia",2026-12-30
+1.0,35.23.3M,"Sostituzione di valvola mitrale con protesi biologica, video-assistita [mini-toracotomia]",2026-12-30
+1.0,35.23.4B,"Sostituzione endovascolare della valvola mitrale con bioprotesi, per via trans-femorale percutanea",2026-12-30
+1.0,35.23.4D,"Sostituzione endovascolare della valvola mitrale con bioprotesi, per via trans-apicale",2026-12-30
+1.0,35.23.Z0,Altra sostituzione della valvola mitrale con bioprotesi,2026-12-30
+1.0,35.24.1C,"Sostituzione di valvola mitrale con protesi meccanica/sintetica, sternotomia parziale",2026-12-30
+1.0,35.24.2C,"Sostituzione di valvola mitrale con protesi meccanica/sintetica, sternotomia completa",2026-12-30
+1.0,35.24.3C,"Sostituzione di valvola mitrale con protesi meccanica/sintetica, mini-toracotomia",2026-12-30
+1.0,35.24.3M,"Sostituzione di valvola mitrale con protesi meccanica/sintetica,video-assistita [mini-toracotomia]",2026-12-30
+1.0,35.24.Z0,Altra sostituzione di valvola mitrale con protesi meccanica/sintetica,2026-12-30
+1.0,35.25.1B,"Sostituzione endovascolare percutanea di valvola polmonare, con protesi biologica",2026-12-30
+1.0,35.25.1C,"Sostituzione a cielo aperto di valvola polmonare, con protesi biologica",2026-12-30
+1.0,35.25.Z0,Altra sostituzione di valvola polmonare con bioprotesi,2026-12-30
+1.0,35.26.1C,"Sostituzione di valvola polmonare, approccio chirurgico aperto, con protesi meccanica/sintetica",2026-12-30
+1.0,35.26.Z0,Altra sostituzione di valvola polmonare con protesi meccanica/sintetica,2026-12-30
+1.0,35.27.1C,"Sostituzione a cielo aperto di valvola tricuspide con protesi biologica, sternotomia parziale",2026-12-30
+1.0,35.27.2C,"Sostituzione a cielo aperto di valvola tricuspide con protesi biologica, sternotomia completa",2026-12-30
+1.0,35.27.3C,"Sostituzione a cielo aperto di valvola tricuspide con protesi biologica, mini-toracotomia",2026-12-30
+1.0,35.27.3M,"Sostituzione a cielo aperto di valvola tricuspide con protesi biologica, video-assistita [mini-toracotomia]",2026-12-30
+1.0,35.27.4B,Impianto endovascolare percutaneo di valvola tricuspide con bioprotesi [mediante catetere],2026-12-30
+1.0,35.27.5B,Impianto endovascolare di valvola tricuspide eterotopica (protesi biologica),2026-12-30
+1.0,35.27.Z0,Altra sostituzione di valvola tricuspide con bioprotesi,2026-12-30
+1.0,35.28.1C,"Sostituzione di valvola tricuspide con protesi sintetica, sternotomia parziale",2026-12-30
+1.0,35.28.2C,"Sostituzione di valvola tricuspide con protesi sintetica, sternotomia completa",2026-12-30
+1.0,35.28.3C,"Sostituzione di valvola tricuspide con protesi sintetica, mini-toracotomia",2026-12-30
+1.0,35.28.3M,"Sostituzione di valvola tricuspide con protesi sintetica, video-assistita [mini-toracotomia]",2026-12-30
+1.0,35.28.Z0,Altra sostituzione di valvola tricuspide con protesi sintetica/meccanica,2026-12-30
+1.0,35.29.1C,"Sostituzione contemporanea di valvola e radice aortica con protesi biologica e reimpianto delle coronarie, sternotomia parziale",2026-12-30
+1.0,35.29.2C,"Sostituzione contemporanea di valvola e radice aortica con protesi biologica e reimpianto delle coronarie, sternotomia completa",2026-12-30
+1.0,35.29.3C,"Sostituzione contemporanea di valvola e radice aortica con protesi biologica e reimpianto delle coronarie, mini-toracotomia",2026-12-30
+1.0,35.29.4C,"Sostituzione contemporanea di valvola e radice aortica con protesi [meccanica] e reimpianto delle coronarie, sternotomia parziale",2026-12-30
+1.0,35.29.5C,"Sostituzione contemporanea di valvola e radice aortica con protesi [meccanica] e reimpianto delle coronarie, sternotomia completa",2026-12-30
+1.0,35.29.6C,"Sostituzione contemporanea di valvola e radice aortica con protesi [meccanica] e reimpianto delle coronarie, mini-toracotomia",2026-12-30
+1.0,35.2A.1C,"Revisione di protesi di valvola aortica, sternotomia parziale",2026-12-30
+1.0,"35.2A.1C ",Sostituzione di valvola cardiaca,2026-12-30
+1.0,35.2A.2C,"Revisione di protesi di valvola aortica, sternotomia completa",2026-12-30
+1.0,35.2A.3C,"Revisione di protesi di valvola aortica, mini-toracotomia",2026-12-30
+1.0,35.2A.3M,"Revisione di protesi di valvola aortica, video-assistita [mini-toracotomia]",2026-12-30
+1.0,35.2A.4B,"Revisione di protesi di valvola aortica, endovascolare percutanea",2026-12-30
+1.0,35.2A.4D,"Revisione di protesi di valvola aortica, endovascolare con accesso chirurgico",2026-12-30
+1.0,35.2B.1C,"Revisione di protesi di valvola mitrale, sternotomia parziale",2026-12-30
+1.0,35.2B.2C,"Revisione di protesi di valvola mitrale, sternotomia completa",2026-12-30
+1.0,35.2B.3C,"Revisione di protesi di valvola mitrale, mini-toracotomia",2026-12-30
+1.0,35.2B.3M,"Revisione di protesi di valvola mitrale, video-assistita [mini-toracotomia]",2026-12-30
+1.0,35.2B.4B,"Revisione di protesi di valvola mitrale, endovascolare percutanea",2026-12-30
+1.0,35.2B.4D,"Revisione di protesi di valvola mitrale, endovascolare con accesso chirurgico",2026-12-30
+1.0,35.2C.1C,"Revisione di protesi di valvola polmonare, sternotomia parziale",2026-12-30
+1.0,35.2C.2C,"Revisione di protesi di valvola polmonare, sternotomia completa",2026-12-30
+1.0,35.2C.3C,"Revisione di protesi di valvola polmonare, mini-toracotomia",2026-12-30
+1.0,35.2C.3M,"Revisione di protesi di valvola polmonare, video-assistita [mini-toracotomia]",2026-12-30
+1.0,35.2C.4B,"Revisione di protesi di valvola polmonare, endovascolare percutanea",2026-12-30
+1.0,35.2C.4D,"Revisione di protesi di valvola polmonare, endovascolare con accesso chirurgico",2026-12-30
+1.0,35.2D.1C,"Revisione di protesi di valvola tricuspide, sternotomia parziale",2026-12-30
+1.0,35.2D.2C,"Revisione di protesi di valvola tricuspide, sternotomia completa",2026-12-30
+1.0,35.2D.3C,"Revisione di protesi di valvola tricuspide, mini-toracotomia",2026-12-30
+1.0,35.2D.3M,"Revisione di protesi di valvola tricuspide, video-assistita [mini-toracotomia]",2026-12-30
+1.0,35.2D.4B,"Revisione di protesi di valvola tricuspide, endovascolare percutanea",2026-12-30
+1.0,35.2D.4D,"Revisione di protesi di valvola tricuspide, endovascolare con accesso chirurgico",2026-12-30
+1.0,35.2E.1C,"Rimozione di protesi di valvola aortica, sternotomia parziale",2026-12-30
+1.0,35.2E.2C,"Rimozione di protesi di valvola aortica, sternotomia completa",2026-12-30
+1.0,35.2E.3C,"Rimozione di protesi di valvola aortica, mini-toracotomia",2026-12-30
+1.0,35.2E.3M,"Rimozione di protesi di valvola aortica, video-assisita [mini-toracotomia]",2026-12-30
+1.0,35.2F.1C,"Rimozione di protesi di valvola mitrale, sternotomia parziale",2026-12-30
+1.0,35.2F.2C,"Rimozione di protesi di valvola mitrale, sternotomia completa",2026-12-30
+1.0,35.2F.3C,"Rimozione di protesi di valvola mitrale, mini-toracotomia",2026-12-30
+1.0,35.2F.3M,"Rimozione di protesi di valvola mitrale, video-assisita [mini-toracotomia]",2026-12-30
+1.0,35.2G.1C,"Rimozione di protesi di valvola polmonare, sternotomia parziale",2026-12-30
+1.0,35.2G.2C,"Rimozione di protesi di valvola polmonare, sternotomia completa",2026-12-30
+1.0,35.2G.3C,"Rimozione di protesi di valvola polmonare, mini-toracotomia",2026-12-30
+1.0,35.2G.3M,"Rimozione di protesi di valvola polmonare, video-assisita [mini-toracotomia]",2026-12-30
+1.0,35.2H.1C,"Rimozione di protesi di valvola tricuspide, sternotomia parziale",2026-12-30
+1.0,35.2H.2C,"Rimozione di protesi di valvola tricuspide, sternotomia completa",2026-12-30
+1.0,35.2H.3C,"Rimozione di protesi di valvola tricuspide, mini-toracotomia",2026-12-30
+1.0,35.2H.3M,"Rimozione di protesi di valvola tricuspide, video-assisita [mini-toracotomia]",2026-12-30
+1.0,35.2K.Z1,Altra revisione di sostituzione di valvola cardiaca,2026-12-30
+1.0,35.2K.Z2,Altra revisione di protesi di valvola cardiaca,2026-12-30
+1.0,37.51.0C,Trapianto di cuore,2026-12-30
+1.0,39.55.0C,"Reimpianto di vaso renale aberrante, a cielo aperto",2026-12-30
+1.0,39.59.00,Riparazione di finestra aortopolmonare,2026-12-30
+1.0,39.59.10,Costruzione di valvole venose periferiche,2026-12-30
+1.0,39.59.20,Plicatura di vena periferica,2026-12-30
+1.0,39.59.30,Reimpianto di arteria,2026-12-30
+1.0,39.59.Z0,Altra riparazione di vasi,2026-12-30
+1.0,41.00.00,Trapianto autologo di cellule staminali di midollo osseo con depurazione,2026-12-30
+1.0,41.01.00,Trapianto autologo di cellule staminali di midollo osseo senza depurazione,2026-12-30
+1.0,41.02.10,Trapianto allogenico con depurazione di cellule staminali di midollo osseo da donatore consanguineo HLA-compatibile,2026-12-30
+1.0,41.02.20,Trapianto allogenico con depurazione di cellule staminali di midollo osseo da donatore consanguineo HLA-identico,2026-12-30
+1.0,41.02.30,Trapianto allogenico con depurazione di cellule staminali di midollo osseo da donatore consanguineo aploidentico,2026-12-30
+1.0,41.02.40,"Trapianto allogenico con depurazione di cellule staminali di midollo osseo da donatore consanguineo non HLA-identico, non aploidentico",2026-12-30
+1.0,41.02.50,Trapianto allogenico con depurazione di cellule staminali di midollo osseo da donatore non consanguineo HLA-compatibile,2026-12-30
+1.0,41.02.60,Trapianto allogenico con depurazione di cellule staminali di midollo osseo da donatore non consanguineo HLA-identico,2026-12-30
+1.0,41.02.70,"Trapianto allogenico con depurazione di cellule staminali di midollo osseo da donatore non consanguineo non HLA-identico, non aploidentico",2026-12-30
+1.0,41.02.80,Trapianto allogenico con depurazione di cellule staminali di midollo osseo da donatore non consanguineo parzialmente compatibile,2026-12-30
+1.0,41.02.Z0,Altro trapianto di midollo osseo allogenico con depurazione,2026-12-30
+1.0,41.03.10,Trapianto allogenico di cellule staminali di midollo osseo da donatore consanguineo HLA-compatibile,2026-12-30
+1.0,41.03.20,Trapianto allogenico di cellule staminali di midollo osseo da donatore consanguineo HLA-identico,2026-12-30
+1.0,41.03.30,Trapianto allogenico di cellule staminali di midollo osseo da donatore consanguineo aploidentico,2026-12-30
+1.0,41.03.40,"Trapianto allogenico di cellule staminali di midollo osseo da donatore consanguineo non HLA-identico, non aploidentico",2026-12-30
+1.0,41.03.50,Trapianto allogenico di cellule staminali di midollo osseo da donatore non consanguineo HLA-compatibile,2026-12-30
+1.0,41.03.60,Trapianto allogenico di cellule staminali di midollo osseo da donatore non consanguineo HLA-identico,2026-12-30
+1.0,41.03.70,"Trapianto allogenico di cellule staminali di midollo osseo da donatore non consanguineo non HLA-identico, non aploidentico",2026-12-30
+1.0,41.03.80,Trapianto allogenico di cellule staminali di midollo osseo da donatore non consanguineo parzialmente compatibile,2026-12-30
+1.0,41.03.Z0,Altro trapianto di midollo osseo allogenico (senza depurazione),2026-12-30
+1.0,41.05.10,Trapianto autologo di cellule staminali ematopoietiche del sangue periferico con selezione cellulare ex vivo,2026-12-30
+1.0,41.05.20,Trapianto autologo di cellule staminali ematopoietiche del sangue periferico con deplezione cellulare ex vivo,2026-12-30
+1.0,41.05.Z0,Altro trapianto autologo di cellule staminali ematopoietiche del sangue periferico con depurazione,2026-12-30
+1.0,41.07.10,Trapianto allogenico con depurazione di cellule ematopoietiche di sangue periferico da donatore consanguineo HLA-compatibile,2026-12-30
+1.0,41.07.20,Trapianto allogenico con depurazione di cellule ematopoietiche di sangue periferico da donatore consanguineo HLA-identico,2026-12-30
+1.0,41.07.30,Trapianto allogenico con depurazione di cellule ematopoietiche di sangue periferico da donatore consanguineo aploidentico,2026-12-30
+1.0,41.07.40,"Trapianto allogenico con depurazione di cellule ematopoietiche di sangue periferico da donatore consanguineo non HLA-identico, non aploidentico",2026-12-30
+1.0,41.07.50,Trapianto allogenico con depurazione di cellule ematopoietiche di sangue periferico da donatore non consanguineo HLA-compatibile,2026-12-30
+1.0,41.07.60,Trapianto allogenico con depurazione di cellule ematopoietiche di sangue periferico da donatore non consanguineo HLA-identico,2026-12-30
+1.0,41.07.70,"Trapianto allogenico con depurazione di cellule ematopoietiche di sangue periferico da donatore non consanguineo non HLA-identico, non aploidentico",2026-12-30
+1.0,41.07.80,Trapianto allogenico con depurazione di cellule ematopoietiche di sangue periferico da donatore non consanguineo parzialmente compatibile,2026-12-30
+1.0,41.07.Z0,Altro trapianto allogenico di cellule ematopoietiche di sangue periferico con depurazione,2026-12-30
+1.0,41.0A.10,Trapianto allogenico di cellule staminali ematopoietiche da sangue del cordone ombelicale da donatore consanguineo HLA-compatibile,2026-12-30
+1.0,41.0A.20,Trapianto allogenico di cellule staminali ematopoietiche da sangue del cordone ombelicale da donatore consanguineo HLA-identico,2026-12-30
+1.0,41.0A.30,Trapianto allogenico di cellule staminali ematopoietiche da sangue del cordone ombelicale da donatore consanguineo aploidentico,2026-12-30
+1.0,41.0A.40,Trapianto allogenico di cellule staminali ematopoietiche da sangue del cordone ombelicale da donatore non consanguineo HLA-compatibile,2026-12-30
+1.0,41.0A.50,Trapianto allogenico di cellule staminali ematopoietiche da sangue del cordone ombelicale da donatore non consanguineo HLA-identico,2026-12-30
+1.0,41.0A.60,Trapianto allogenico di cellule staminali ematopoietiche da sangue del cordone ombelicale da donatore non consanguineo parzialmente compatibile,2026-12-30
+1.0,41.0A.Z0,Altro trapianto di cellule staminali ematopoietiche da sangue del cordone ombelicale,2026-12-30
+1.0,41.0C.10,Trapianto autologo di cellule staminali ematopoietiche CD34+ di midollo osseo geneticamente modificate ex vivo,2026-12-30
+1.0,41.0C.20,Trapianto autologo di cellule staminali ematopoietiche CD34+ di sangue periferico geneticamente modificate ex vivo,2026-12-30
+1.0,41.0C.Z0,Altro trapianto autologo di cellule staminali ematopoietiche geneticamente modificate,2026-12-30
+1.0,41.0Z.10,Altro trapianto del midollo osseo,2026-12-30
+1.0,41.0Z.20,Altro trapianto di cellule staminali ematopoietiche,2026-12-30
+1.0,41.91.0P,Prelievo percutaneo di midollo osseo [agoaspirato] da donatore per trapianto allogenico e autologo,2026-12-30
+1.0,41.91.10,Raccolta di cellule staminali del sangue del cordone ombelicale per trapianto,2026-12-30
+1.0,41.91.20,Raccolta di sangue del cordone ombelicale per trapianto autologo,2026-12-30
+1.0,41.91.Z0,Altre raccolte di midollo osseo o di cellule staminali emopoietiche per trapianto,2026-12-30
+1.0,41.94.0C,Trapianto di milza,2026-12-30
+1.0,41.A0.10,Trapianto autologo di linfociti T geneticamente modificati per esprimere recettori chimerici dell���antigene,2026-12-30
+1.0,46.97.0C,"Trapianto intestinale, a cielo aperto",2026-12-30
+1.0,46.97.Z0,Altro trapianto di intestino,2026-12-30
+1.0,49.74.00,Trasposizione del muscolo gracile per incontinenza anale,2026-12-30
+1.0,50.51.1C,"Trapianto di fegato ausiliario, a cielo aperto",2026-12-30
+1.0,50.51.1S,"Trapianto di fegato ausiliario, laparoscopico",2026-12-30
+1.0,50.52.1C,"Trapianto di fegato intero, a cielo aperto",2026-12-30
+1.0,50.52.1S,"Trapianto di fegato intero, laparoscopico",2026-12-30
+1.0,50.52.2C,"Trapianto di fegato intero con epatico-digiunostomia, a cielo aperto",2026-12-30
+1.0,50.52.2S,"Trapianto di fegato intero con epatico-digiunostomia, laparoscopico",2026-12-30
+1.0,50.53.1C,"Trapianto di fegato ""split"" (fegato di donatore diviso in pi�� parti), a cielo aperto",2026-12-30
+1.0,50.53.1S,"Trapianto di fegato ""split"" (fegato di donatore diviso in pi�� parti), laparoscopico",2026-12-30
+1.0,50.53.2C,"Trapianto di fegato ""split"" (fegato di donatore diviso in pi�� parti) con epatico-digiunostomia, a cielo aperto",2026-12-30
+1.0,50.53.2S,"Trapianto di fegato ""split"" (fegato di donatore diviso in pi�� parti) con epatico-digiunostomia, laparoscopico",2026-12-30
+1.0,50.54.1C,Trapianto combinato fegato ed intestino [a cielo aperto],2026-12-30
+1.0,50.54.2C,Trapianto combinato fegato-rene [a cielo aperto],2026-12-30
+1.0,50.54.3C,Trapianto combinato fegato-pancreas-intestino [a cielo aperto],2026-12-30
+1.0,50.54.Z0,Altro trapianto combinato,2026-12-30
+1.0,50.59.Z0,Altro trapianto del fegato,2026-12-30
+1.0,52.82.1C,Trapianto isolato di pancreas [a cielo aperto],2026-12-30
+1.0,52.82.1C,Trapianto isolato di pancreas [a cielo aperto],2026-12-30
+1.0,52.83.1C,Trapianto combinato di pancreas e rene [a cielo aperto],2026-12-30
+1.0,52.83.1C,Trapianto combinato di pancreas e rene [a cielo aperto],2026-12-30
+1.0,52.84.0P,Autotrapianto percutaneo di cellule del Langerhans,2026-12-30
+1.0,52.84.0P,Autotrapianto percutaneo di cellule del Langerhans,2026-12-30
+1.0,52.85.0P,Allotrapianto percutaneo di cellule del Langerhans,2026-12-30
+1.0,52.95.Z0,Altra riparazione del pancreas,2026-12-30
+1.0,52.95.Z0,Altra riparazione del pancreas,2026-12-30
+1.0,55.61.1C,"Autotrapianto di rene con uretero-cistostomia, a cielo aperto",2026-12-30
+1.0,55.61.1S,"Autotrapianto di rene con uretero-cistostomia, laparoscopica",2026-12-30
+1.0,55.61.2C,"Autotrapianto di rene intracorporeo (con uretero-ureterostomia), a cielo aperto",2026-12-30
+1.0,55.61.2S,Autotrapianto di rene intracorporeo (con uretero-ureterostomia) laparoscopico,2026-12-30
+1.0,55.61.3C,"Autotrapianto di rene (nefrectomia con interposizione ileale del rene), a cielo aperto",2026-12-30
+1.0,55.61.Z0,Altro autotrapianto di rene,2026-12-30
+1.0,55.62.1C,Allotrapianto di rene a cielo aperto,2026-12-30
+1.0,55.62.1C,Allotrapianto di rene a cielo aperto,2026-12-30
+1.0,55.62.2C,Doppio (allo) trapianto di rene [a cielo aperto],2026-12-30
+1.0,55.62.2C,Doppio (allo) trapianto di rene [a cielo aperto],2026-12-30
+1.0,55.62.3C,Ritrapianto di un rene nella stessa degenza ospedaliera [a cielo aperto],2026-12-30
+1.0,55.62.3C,Ritrapianto di un rene nella stessa degenza ospedaliera [a cielo aperto],2026-12-30
+1.0,55.62.Z0,Altro allotrapianto di rene,2026-12-30
+1.0,55.62.Z0,Altro allotrapianto di rene,2026-12-30
+1.0,55.69.1C,Trapianto di rene singenico (da gemello vivente) (isotrapianto) [a cielo aperto],2026-12-30
+1.0,55.69.1C,Trapianto di rene singenico (da gemello vivente) (isotrapianto) [a cielo aperto],2026-12-30
+1.0,55.69.Z0,Altro eterotrapianto di rene,2026-12-30
+1.0,55.69.Z0,Altro eterotrapianto di rene,2026-12-30
+1.0,65.72.0C,"Reimpianto di ovaio, a cielo aperto",2026-12-30
+1.0,65.75.0S,Reimpianto di ovaio per via laparoscopica,2026-12-30
+1.0,65.92.00,Trapianto di ovaio,2026-12-30
+1.0,78.0Z.00,Altro innesto osseo [escluso ossa facciali],2026-12-30
+1.0,78.0Z.10,Altro lembo osseo [escluso ossa facciali],2026-12-30
+1.0,82.51.00,Avanzamento di tendini della mano SAI,2026-12-30
+1.0,82.51.20,Avanzamento di tendini di polso e avambraccio,2026-12-30
+1.0,82.52.00,Arretramento di tendini della mano SAI,2026-12-30
+1.0,82.52.20,Arretramento di tendini del polso e dell'avambraccio,2026-12-30
+1.0,82.53.00,Reinserzione di tendini della mano SAI,2026-12-30
+1.0,82.54.00,Reinserzione di muscoli della mano SAI,2026-12-30
+1.0,82.54.20,Reinserzione di muscoli del polso e dell'avambraccio,2026-12-30
+1.0,82.55.00,Altra modificazione di lunghezza di tendini e muscoli della mano SAI,2026-12-30
+1.0,82.56.10,Trasposizione singola di tendini della mano,2026-12-30
+1.0,82.56.20,Trasposizione multipla di tendini della mano,2026-12-30
+1.0,82.56.30,"Innesto di tendini [tenoplastica sostitutiva] della mano, singolo, autologo",2026-12-30
+1.0,82.56.30,"Innesto di tendini [tenoplastica sostitutiva] della mano, singolo, autologo",2026-12-30
+1.0,82.56.40,"Innesto di tendini [tenoplastica sostitutiva] della mano, multiplo, autologo",2026-12-30
+1.0,82.56.40,"Innesto di tendini [tenoplastica sostitutiva] della mano, multiplo, autologo",2026-12-30
+1.0,82.56.50,"Innesto di tendini [tenoplastica sostitutiva] della mano, singolo, omologo",2026-12-30
+1.0,82.56.50,"Innesto di tendini [tenoplastica sostitutiva] della mano, singolo, omologo",2026-12-30
+1.0,82.56.60,"Innesto di tendini [tenoplastica sostitutiva] della mano, multiplo, omologo",2026-12-30
+1.0,82.56.60,"Innesto di tendini [tenoplastica sostitutiva] della mano, multiplo, omologo",2026-12-30
+1.0,82.56.70,"Innesto di tendini [tenoplastica sostitutiva] della mano, singolo, sintetico",2026-12-30
+1.0,82.56.70,"Innesto di tendini [tenoplastica sostitutiva] della mano, singolo, sintetico",2026-12-30
+1.0,82.56.80,"Innesto di tendini [tenoplastica sostitutiva] della mano, multiplo, sintetico",2026-12-30
+1.0,82.56.80,"Innesto di tendini [tenoplastica sostitutiva] della mano, multiplo, sintetico",2026-12-30
+1.0,82.56.90,Revisione di innesto di tendini della mano senza sostituzione,2026-12-30
+1.0,82.56.90,Revisione di innesto di tendini della mano senza sostituzione,2026-12-30
+1.0,82.56.Z0,"Altro trasferimento o trapianto di tendini della mano, NAS",2026-12-30
+1.0,82.56.Z0,"Altro trasferimento o trapianto di tendini della mano, NAS",2026-12-30
+1.0,82.58.00,Altro trasferimento o trapianto di muscoli della mano,2026-12-30
+1.0,82.58.00,Altro trasferimento o trapianto di muscoli della mano,2026-12-30
+1.0,82.5Z.00,Altra trasposizione di muscoli della mano,2026-12-30
+1.0,82.72.00,Intervento di plastica sulla mano con innesto di muscolo o fascia muscolare SAI,2026-12-30
+1.0,83.75.10,Trasposizione di tendini di testa e collo,2026-12-30
+1.0,83.75.50,Trasposizione di tendini della spalla,2026-12-30
+1.0,83.75.5A,Trasposizione artroscopica di tendini della spalla,2026-12-30
+1.0,83.75.70,Trasposizione di tendini di braccio e gomito,2026-12-30
+1.0,83.75.A0,"Trasposizione di tendini della parete toracica, addome e dorso",2026-12-30
+1.0,83.75.D0,Trasposizione di tendini della regione inguinale e genitale e natiche,2026-12-30
+1.0,83.75.G0,Trasposizione di tendini delle estremit�� inferiore,2026-12-30
+1.0,83.77.10,Trasposizione di muscoli di testa e collo,2026-12-30
+1.0,83.77.50,Trasposizione di muscoli della spalla,2026-12-30
+1.0,83.77.5A,Trasposizione artroscopica di muscoli della spalla,2026-12-30
+1.0,83.77.70,Trasposizione di muscoli di braccio e gomito,2026-12-30
+1.0,83.77.A0,"Trasposizione di muscoli della parete toracica, addome e dorso",2026-12-30
+1.0,83.77.D0,Trasposizione di muscoli della regione inguinale e genitale e natiche,2026-12-30
+1.0,83.77.G0,Trasposizione di muscoli delle estremit�� inferiore,2026-12-30
+1.0,83.82.10,Innesto di muscoli e fasce di testa e collo,2026-12-30
+1.0,83.82.50,Innesto di muscoli e fasce della spalla,2026-12-30
+1.0,83.82.5A,Innesto artroscopico di muscoli e fasce della spalla,2026-12-30
+1.0,83.82.70,Innesto di muscoli e fasce di braccio e gomito,2026-12-30
+1.0,83.82.A0,"Innesto di muscoli e fasce della parete toracica, addome e dorso",2026-12-30
+1.0,83.82.D0,Innesto di muscoli e fasce della regione inguinale e genitale e natiche,2026-12-30
+1.0,83.82.G0,Innesto di muscoli e fasce delle estremit�� inferiore,2026-12-30
+1.0,85.97.20,Impianto di matrice sintetica periprotesica per la ricostruzione mammaria,2026-12-30
+1.0,85.97.40,Rimozione di matrice sintetica periprotesica per la ricostruzione mammaria,2026-12-30
+1.0,86.65.00,Innesto eterologo (xenoinnesto) di cute,2026-12-30
+1.0,86.66.10,Innesto omologo [isoinnesto (HLA compatibile)] di cute,2026-12-30
+1.0,86.66.10,Innesto omologo [isoinnesto (HLA compatibile)] di cute,2026-12-30
+1.0,86.66.20,Alloinnesto (HLA non compatibile) di cute,2026-12-30
+1.0,86.66.20,Alloinnesto (HLA non compatibile) di cute,2026-12-30
+1.0,86.67.20,Impianto di materiale sintetico con funzione rigenerativa del derma,2026-12-30
+1.0,86.67.30,Impianto di materiale biologico con funzione rigenerativa del derma,2026-12-30
+1.0,86.67.40,Impianto di matrice sintetica di cute e sottocute,2026-12-30
+1.0,86.67.50,Impianto di matrice biologica di cute e sottocute,2026-12-30
+1.0,86.67.60,Sostituzione di matrice sintetica di cute e sottocute,2026-12-30
+1.0,86.67.70,Sostituzione di matrice biologica di cute e sottocute,2026-12-30
+1.0,86.67.Z0,Altro impianto di derma rigenerativo,2026-12-30
+1.0,86.68.10,Rimozione di matrice sintetica,2026-12-30
+1.0,86.68.20,Rimozione di matrice biologica,2026-12-30
+1.0,86.69.10,Innesto di tessuto adiposo,2026-12-30
+1.0,86.69.20,Innesto dermo-adiposo,2026-12-30
+1.0,86.69.30,Innesto di cute sintetica,2026-12-30
+1.0,86.69.Z1,Altro innesto di derma,2026-12-30
+1.0,86.69.Z2,Altro innesto cartilagineo,2026-12-30
+1.0,86.69.Z3,Altro innesto di cute su altre sedi,2026-12-30
